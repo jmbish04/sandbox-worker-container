@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="gh-sandbox-container" data-icon="lucide:container">
+  <defs><linearGradient id="g120" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="hsl(120 72% 56%)"/><stop offset="1" stop-color="hsl(174 68% 40%)"/></linearGradient></defs>
+  <rect width="256" height="256" rx="90" fill="url(#g120)"/>
+  <svg x="51" y="51" width="154" height="154" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M22 7.7c0-.6-.4-1.2-.8-1.5l-6.3-3.9a1.72 1.72 0 0 0-1.7 0l-10.3 6c-.5.2-.9.8-.9 1.4v6.6c0 .5.4 1.2.8 1.5l6.3 3.9a1.72 1.72 0 0 0 1.7 0l10.3-6c.5-.3.9-1 .9-1.5Z" />
+  <path d="M10 21.9V14L2.1 9.1" />
+  <path d="m10 14 11.9-6.9" />
+  <path d="M14 19.8v-8.1" />
+  <path d="M18 17.5V9.4" /></svg>
+</svg>
